@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "record_start": "2026-11-17",
  "rows": [
   {
@@ -21,8 +21,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pjsxe.g5j94315.g00pjsxe.g5j95be9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2Fpch4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla%2Fi%2F10001278%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pjsxe.g5j94315.g00pjsxe.g5j95be9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2Fpch4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla%2Fi%2F10001278%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vanilla/cabinet/page/vd/pch/pch4_2605_01.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "frantz:10000289",
@@ -43,8 +43,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00psrye.g5j94fcb.g00psrye.g5j955d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffrantz%2Fpudding-02-04%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffrantz%2Fi%2F10000289%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00psrye.g5j94fcb.g00psrye.g5j955d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffrantz%2Fpudding-02-04%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffrantz%2Fi%2F10000289%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/frantz/photo/640/pudding-02-04.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "oyaizu:10000005",
@@ -65,8 +65,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00s4sve.g5j9464a.g00s4sve.g5j95882/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foyaizu%2F10000005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foyaizu%2Fi%2F10000005%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00s4sve.g5j9464a.g00s4sve.g5j95882/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foyaizu%2F10000005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foyaizu%2Fi%2F10000005%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oyaizu/cabinet/04487240/10000005fuyu.jpg?_ex=300x300",
-   "days": 9,
-   "spark": "0.0,26.0 15.0,26.0 30.0,26.0 45.0,26.0 60.0,26.0 75.0,26.0 90.0,26.0 105.0,26.0 120.0,26.0"
+   "days": 10,
+   "spark": "0.0,26.0 13.3,26.0 26.7,26.0 40.0,26.0 53.3,26.0 66.7,26.0 80.0,26.0 93.3,26.0 106.7,26.0 120.0,26.0"
   },
   {
    "code": "henri-charpentier:10002022",
@@ -81,14 +81,14 @@
    "diff_s": "",
    "point_rate": 10,
    "postage_free": true,
-   "review_count": 5351,
+   "review_count": 5357,
    "review_average": 4.76,
    "shop": "アンリ・シャルパンティエ",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxe.g5j94d4b.g00qsfxe.g5j952d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F772933%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10002022%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxe.g5j94d4b.g00qsfxe.g5j952d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F772933%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10002022%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/specialfeature/gines/hfm-20pi_i2.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "frantz:10001238",
@@ -109,8 +109,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00psrye.g5j94fcb.g00psrye.g5j955d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffrantz%2F713237%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffrantz%2Fi%2F10001238%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00psrye.g5j94fcb.g00psrye.g5j955d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffrantz%2F713237%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffrantz%2Fi%2F10001238%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/frantz/photo/640/wd-03-no1.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "kitanokashi-kafuu:10000037",
@@ -131,8 +131,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qeime.g5j94209.g00qeime.g5j9526f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitanokashi-kafuu%2Fotamesi_om%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkitanokashi-kafuu%2Fi%2F10000037%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qeime.g5j94209.g00qeime.g5j9526f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitanokashi-kafuu%2Fotamesi_om%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkitanokashi-kafuu%2Fi%2F10000037%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kitanokashi-kafuu/cabinet/omelet_set/20250416_om1.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "zaiho:10000270",
@@ -147,14 +147,14 @@
    "diff_s": "",
    "point_rate": 5,
    "postage_free": false,
-   "review_count": 4071,
+   "review_count": 4074,
    "review_average": 4.67,
    "shop": "財宝公式通販 楽天市場店",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00scqse.g5j94c2e.g00scqse.g5j958e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaiho%2F487-c1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fzaiho%2Fi%2F10000270%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00scqse.g5j94c2e.g00scqse.g5j958e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaiho%2F487-c1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fzaiho%2Fi%2F10000270%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/zaiho/cabinet/item/sweets/487-c1_m_p3.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "s-royal:10000527",
@@ -175,8 +175,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r8jxe.g5j941b3.g00r8jxe.g5j959da/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fs-royal%2F934%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fs-royal%2Fi%2F10000527%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r8jxe.g5j941b3.g00r8jxe.g5j959da/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fs-royal%2F934%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fs-royal%2Fi%2F10000527%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/s-royal/cabinet/itemthumb/imgrc0136475251.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "vanilla:10001123",
@@ -197,8 +197,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pjsxe.g5j94315.g00pjsxe.g5j95be9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2F179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla%2Fi%2F10001123%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pjsxe.g5j94315.g00pjsxe.g5j95be9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2F179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla%2Fi%2F10001123%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vanilla/cabinet/500/standard/normal/179.jpg?_ex=300x300",
-   "days": 16,
-   "spark": "0.0,26.0 8.0,26.0 16.0,26.0 24.0,26.0 32.0,26.0 40.0,26.0 48.0,26.0 56.0,26.0 64.0,26.0 72.0,26.0 80.0,26.0 88.0,26.0 96.0,26.0 104.0,26.0 112.0,26.0 120.0,26.0"
+   "days": 17,
+   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
   },
   {
    "code": "letao:10000092",
@@ -211,7 +211,7 @@
    "is_low": true,
    "diff": 0,
    "diff_s": "",
-   "point_rate": 1,
+   "point_rate": 10,
    "postage_free": false,
    "review_count": 2474,
    "review_average": 4.72,
@@ -219,8 +219,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rjike.g5j9476a.g00rjike.g5j954ac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fletao%2Ff011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fletao%2Fi%2F10000092%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rjike.g5j9476a.g00rjike.g5j954ac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fletao%2Ff011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fletao%2Fi%2F10000092%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/letao/cabinet/item/point/f011_oseibo26.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "frantz:10001018",
@@ -241,8 +241,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00psrye.g5j94fcb.g00psrye.g5j955d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffrantz%2F566894%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffrantz%2Fi%2F10001018%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00psrye.g5j94fcb.g00psrye.g5j955d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffrantz%2F566894%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffrantz%2Fi%2F10001018%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/frantz/photo/640/cho-c-frc-001.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "frantz:10000931",
@@ -263,8 +263,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00psrye.g5j94fcb.g00psrye.g5j955d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffrantz%2F507666%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffrantz%2Fi%2F10000931%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00psrye.g5j94fcb.g00psrye.g5j955d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffrantz%2F507666%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffrantz%2Fi%2F10000931%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/frantz/photo/640/cheese-01-05.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "sucreyshop:10000030",
@@ -279,14 +279,36 @@
    "diff_s": "",
    "point_rate": 10,
    "postage_free": false,
-   "review_count": 1445,
+   "review_count": 1446,
    "review_average": 4.75,
    "shop": "シュクレイ楽天市場店",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tq9ae.g5j94f3e.g00tq9ae.g5j95c26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucreyshop%2Ftmm01101f%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsucreyshop%2Fi%2F10000030%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tq9ae.g5j94f3e.g00tq9ae.g5j95c26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucreyshop%2Ftmm01101f%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsucreyshop%2Fi%2F10000030%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sucreyshop/cabinet/tmm/tmm01112_thm_p10.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
+  },
+  {
+   "code": "gallershop:10000205",
+   "name": "【最大P14倍】 お歳暮 お菓子 ベルギー王室御用達 チョコレート ガレー ナノバー24個入 詰め合わせ 2026 スイ",
+   "price": 2984,
+   "price_s": "2,984",
+   "low": 2984,
+   "low_s": "2,984",
+   "low_day": "2026-12-04",
+   "is_low": false,
+   "diff": 0,
+   "diff_s": "",
+   "point_rate": 5,
+   "postage_free": true,
+   "review_count": 1343,
+   "review_average": 4.64,
+   "shop": "ベルギーチョコレート ガレー",
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbave.g5j94fdf.g00tbave.g5j95e12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgallershop%2Fgaga000950%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgallershop%2Fi%2F10000205%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tbave.g5j94fdf.g00tbave.g5j95e12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgallershop%2Fgaga000950%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgallershop%2Fi%2F10000205%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gallershop/cabinet/items/galler/nanobar/n24_thmb_2611_rw3b.jpg?_ex=300x300",
+   "days": 1,
+   "spark": ""
   },
   {
    "code": "bellevie-harima:10138175",
@@ -301,14 +323,14 @@
    "diff_s": "",
    "point_rate": 1,
    "postage_free": true,
-   "review_count": 1308,
+   "review_count": 1310,
    "review_average": 4.62,
    "shop": "ソムリエ@ギフト",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9e.g5j94991.g00q1q9e.g5j95d98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Ftry-00003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10138175%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9e.g5j94991.g00q1q9e.g5j95d98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Ftry-00003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10138175%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1204/gift2/cutesl11_s1.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "letao:10000086",
@@ -321,7 +343,7 @@
    "is_low": true,
    "diff": 0,
    "diff_s": "",
-   "point_rate": 1,
+   "point_rate": 10,
    "postage_free": false,
    "review_count": 1019,
    "review_average": 4.71,
@@ -329,12 +351,12 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rjike.g5j9476a.g00rjike.g5j954ac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fletao%2Ff012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fletao%2Fi%2F10000086%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rjike.g5j9476a.g00rjike.g5j954ac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fletao%2Ff012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fletao%2Fi%2F10000086%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/letao/cabinet/item/f012/202603/f012_01.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "marry-gift:10061571",
-   "name": "【高評価★4.60】【 7週間連続！楽天1位 】内祝い 出産内祝い スイーツ【送料無料】中島大祥堂 キュートセレクション",
+   "name": "【スーパーSALE★ポイント最大48.5倍】【高評価★4.60】【 7週間連続！楽天1位 】内祝い 出産内祝い スイーツ",
    "price": 2118,
    "price_s": "2,118",
    "low": 2118,
@@ -345,14 +367,14 @@
    "diff_s": "",
    "point_rate": 2,
    "postage_free": false,
-   "review_count": 969,
+   "review_count": 970,
    "review_average": 4.61,
    "shop": "【公式】ギフトフィールドマリー",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qa7re.g5j941c1.g00qa7re.g5j9577b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarry-gift%2Fsg7142ma014%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarry-gift%2Fi%2F10061571%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qa7re.g5j941c1.g00qa7re.g5j9577b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarry-gift%2Fsg7142ma014%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarry-gift%2Fi%2F10061571%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/marry-gift/cabinet/event_catalog_11/ndr-csb-15.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/marry-gift/cabinet/event_485/ss/ndr-csb-15.jpg?_ex=300x300",
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
    "code": "bellevie-harima:10036134",
@@ -367,36 +389,36 @@
    "diff_s": "",
    "point_rate": 1,
    "postage_free": true,
-   "review_count": 925,
+   "review_count": 926,
    "review_average": 4.67,
    "shop": "ソムリエ@ギフト",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9e.g5j94991.g00q1q9e.g5j95d98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Ftry_00001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10036134%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9e.g5j94991.g00q1q9e.g5j95d98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Ftry_00001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10036134%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1204/gift2/cutesl23u3_s1a.jpg?_ex=300x300",
-   "days": 17,
-   "spark": "0.0,26.0 7.5,26.0 15.0,26.0 22.5,26.0 30.0,26.0 37.5,26.0 45.0,26.0 52.5,26.0 60.0,26.0 67.5,26.0 75.0,26.0 82.5,26.0 90.0,26.0 97.5,26.0 105.0,26.0 112.5,26.0 120.0,26.0"
+   "days": 18,
+   "spark": "0.0,26.0 7.1,26.0 14.1,26.0 21.2,26.0 28.2,26.0 35.3,26.0 42.4,26.0 49.4,26.0 56.5,26.0 63.5,26.0 70.6,26.0 77.6,26.0 84.7,26.0 91.8,26.0 98.8,26.0 105.9,26.0 112.9,26.0 120.0,26.0"
   },
   {
-   "code": "yokumoku:10000415",
-   "name": "【エントリーポイント10倍】【公式】ヨックモック シガール 14本入 お歳暮 クリスマス 冬ギフト お年賀 詰め合わせ ",
-   "price": 1339,
-   "price_s": "1,339",
-   "low": 1339,
-   "low_s": "1,339",
-   "low_day": "2026-11-17",
-   "is_low": true,
+   "code": "gallershop:10000010",
+   "name": "【最大P14倍】 お歳暮 お菓子 ベルギー王室御用達 チョコレート ガレー ミニバー8本入 詰め合わせ 2026 クリス",
+   "price": 2714,
+   "price_s": "2,714",
+   "low": 2714,
+   "low_s": "2,714",
+   "low_day": "2026-12-04",
+   "is_low": false,
    "diff": 0,
    "diff_s": "",
-   "point_rate": 1,
-   "postage_free": false,
-   "review_count": 847,
-   "review_average": 4.08,
-   "shop": "ヨックモック 楽天市場店",
-   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rvx6e.g5j94063.g00rvx6e.g5j95253/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010011201010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyokumoku%2Fi%2F10000415%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rvx6e.g5j94063.g00rvx6e.g5j95253/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010011201010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyokumoku%2Fi%2F10000415%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yokumoku/cabinet/yokumoku_thumbnail/10295304/cigare/cigare_14_p10.jpg?_ex=300x300",
-   "days": 11,
-   "spark": "0.0,26.0 12.0,26.0 24.0,26.0 36.0,26.0 48.0,26.0 60.0,26.0 72.0,26.0 84.0,26.0 96.0,26.0 108.0,26.0 120.0,26.0"
+   "point_rate": 5,
+   "postage_free": true,
+   "review_count": 907,
+   "review_average": 4.62,
+   "shop": "ベルギーチョコレート ガレー",
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbave.g5j94fdf.g00tbave.g5j95e12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgallershop%2Fgaller-24%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgallershop%2Fi%2F10000010%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tbave.g5j94fdf.g00tbave.g5j95e12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgallershop%2Fgaller-24%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgallershop%2Fi%2F10000010%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gallershop/cabinet/items/galler/minibar/m8_thumb_27_rw.jpg?_ex=300x300",
+   "days": 1,
+   "spark": ""
   },
   {
    "code": "yokumoku:10000942",
@@ -417,29 +439,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rvx6e.g5j94063.g00rvx6e.g5j95253/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010020100140%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyokumoku%2Fi%2F10000942%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rvx6e.g5j94063.g00rvx6e.g5j95253/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010020100140%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyokumoku%2Fi%2F10000942%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yokumoku/cabinet/yokumoku_thumbnail/ec/11395991/lingotdor_6_p10.jpg?_ex=300x300",
-   "days": 1,
-   "spark": ""
-  },
-  {
-   "code": "gallershop:10000138",
-   "name": "【最大P10倍】 お歳暮 お菓子 ベルギー王室御用達 ガレー クッキー 15枚入 5種 詰め合わせ 送料無料 2026 ",
-   "price": 2988,
-   "price_s": "2,988",
-   "low": 2988,
-   "low_s": "2,988",
-   "low_day": "2026-12-03",
-   "is_low": false,
-   "diff": 0,
-   "diff_s": "",
-   "point_rate": 1,
-   "postage_free": true,
-   "review_count": 800,
-   "review_average": 4.6,
-   "shop": "ベルギーチョコレート ガレー",
-   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbave.g5j94fdf.g00tbave.g5j95e12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgallershop%2Fgaga003712-a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgallershop%2Fi%2F10000138%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tbave.g5j94fdf.g00tbave.g5j95e12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgallershop%2Fgaga003712-a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgallershop%2Fi%2F10000138%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gallershop/cabinet/items/galler/cookie/ck15_thumb_rw_o1.jpg?_ex=300x300",
-   "days": 1,
+   "days": 2,
    "spark": ""
   }
  ],
