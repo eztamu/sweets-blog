@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "record_start": "2026-11-17",
  "rows": [
   {
@@ -21,8 +21,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_0222%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000061%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_0222%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000061%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/api/item6904_img01.jpg?_ex=300x300",
-   "days": 12,
-   "spark": "0.0,26.0 10.9,26.0 21.8,26.0 32.7,26.0 43.6,26.0 54.5,26.0 65.5,26.0 76.4,26.0 87.3,26.0 98.2,26.0 109.1,26.0 120.0,26.0"
+   "days": 13,
+   "spark": "0.0,26.0 10.0,26.0 20.0,26.0 30.0,26.0 40.0,26.0 50.0,26.0 60.0,26.0 70.0,26.0 80.0,26.0 90.0,26.0 100.0,26.0 110.0,26.0 120.0,26.0"
   },
   {
    "code": "cozycorner:10001834",
@@ -43,7 +43,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qt84e.g5j94d45.g00qt84e.g5j95013/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcozycorner%2Fktncd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcozycorner%2Fi%2F10001834%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qt84e.g5j94d45.g00qt84e.g5j95013/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcozycorner%2Fktncd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcozycorner%2Fi%2F10001834%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cozycorner/cabinet/bnr/ktncdr26p10.jpg?_ex=300x300",
-   "days": 31,
+   "days": 32,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -65,7 +65,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qt84e.g5j94d45.g00qt84e.g5j95013/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcozycorner%2Fktnd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcozycorner%2Fi%2F10001833%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qt84e.g5j94d45.g00qt84e.g5j95013/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcozycorner%2Fktnd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcozycorner%2Fi%2F10001833%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cozycorner/cabinet/aldeco/11726044/ktndr.jpg?_ex=300x300",
-   "days": 31,
+   "days": 32,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -87,8 +87,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_0211%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000046%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_0211%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000046%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/api/item6903_img01.jpg?_ex=300x300",
-   "days": 12,
-   "spark": "0.0,26.0 10.9,26.0 21.8,26.0 32.7,26.0 43.6,26.0 54.5,26.0 65.5,26.0 76.4,26.0 87.3,26.0 98.2,26.0 109.1,26.0 120.0,26.0"
+   "days": 13,
+   "spark": "0.0,26.0 10.0,26.0 20.0,26.0 30.0,26.0 40.0,26.0 50.0,26.0 60.0,26.0 70.0,26.0 80.0,26.0 90.0,26.0 100.0,26.0 110.0,26.0 120.0,26.0"
   },
   {
    "code": "gdf-tumugu:10000052",
@@ -109,8 +109,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_0216%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000052%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_0216%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000052%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/api/item6910_img01.jpg?_ex=300x300",
-   "days": 12,
-   "spark": "0.0,26.0 10.9,26.0 21.8,26.0 32.7,26.0 43.6,26.0 54.5,26.0 65.5,26.0 76.4,26.0 87.3,26.0 98.2,26.0 109.1,26.0 120.0,26.0"
+   "days": 13,
+   "spark": "0.0,26.0 10.0,26.0 20.0,26.0 30.0,26.0 40.0,26.0 50.0,26.0 60.0,26.0 70.0,26.0 80.0,26.0 90.0,26.0 100.0,26.0 110.0,26.0 120.0,26.0"
   },
   {
    "code": "gdf-tumugu:10000164",
@@ -131,8 +131,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F1025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000164%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F1025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000164%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/api/item6509_img01.jpg?_ex=300x300",
-   "days": 12,
-   "spark": "0.0,26.0 10.9,26.0 21.8,26.0 32.7,26.0 43.6,26.0 54.5,26.0 65.5,26.0 76.4,26.0 87.3,26.0 98.2,26.0 109.1,26.0 120.0,26.0"
+   "days": 13,
+   "spark": "0.0,26.0 10.0,26.0 20.0,26.0 30.0,26.0 40.0,26.0 50.0,26.0 60.0,26.0 70.0,26.0 80.0,26.0 90.0,26.0 100.0,26.0 110.0,26.0 120.0,26.0"
   },
   {
    "code": "gdf-tumugu:10000057",
@@ -153,8 +153,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_0116%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000057%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_0116%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000057%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/api/item6501_img01.jpg?_ex=300x300",
-   "days": 12,
-   "spark": "0.0,26.0 10.9,26.0 21.8,26.0 32.7,26.0 43.6,26.0 54.5,26.0 65.5,26.0 76.4,26.0 87.3,26.0 98.2,26.0 109.1,26.0 120.0,26.0"
+   "days": 13,
+   "spark": "0.0,26.0 10.0,26.0 20.0,26.0 30.0,26.0 40.0,26.0 50.0,26.0 60.0,26.0 70.0,26.0 80.0,26.0 90.0,26.0 100.0,26.0 110.0,26.0 120.0,26.0"
   },
   {
    "code": "auc-sunfarm:10000189",
@@ -175,7 +175,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qfhke.g5j94fda.g00qfhke.g5j955de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-sunfarm%2F10000189%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-sunfarm%2Fi%2F10000189%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qfhke.g5j94fda.g00qfhke.g5j955de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-sunfarm%2F10000189%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-sunfarm%2Fi%2F10000189%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-sunfarm/cabinet/imgrc0064535962.jpg?_ex=300x300",
-   "days": 31,
+   "days": 32,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -197,7 +197,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qfhke.g5j94fda.g00qfhke.g5j955de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-sunfarm%2F10000043%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-sunfarm%2Fi%2F10000043%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qfhke.g5j94fda.g00qfhke.g5j955de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-sunfarm%2F10000043%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-sunfarm%2Fi%2F10000043%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-sunfarm/cabinet/imgrc0064535962.jpg?_ex=300x300",
-   "days": 31,
+   "days": 32,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -219,8 +219,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F1022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000156%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F1022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000156%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/api/item6508_img01.jpg?_ex=300x300",
-   "days": 12,
-   "spark": "0.0,26.0 10.9,26.0 21.8,26.0 32.7,26.0 43.6,26.0 54.5,26.0 65.5,26.0 76.4,26.0 87.3,26.0 98.2,26.0 109.1,26.0 120.0,26.0"
+   "days": 13,
+   "spark": "0.0,26.0 10.0,26.0 20.0,26.0 30.0,26.0 40.0,26.0 50.0,26.0 60.0,26.0 70.0,26.0 80.0,26.0 90.0,26.0 100.0,26.0 110.0,26.0 120.0,26.0"
   },
   {
    "code": "photocake-santaangela:10000056",
@@ -241,7 +241,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u46we.g5j94a9f.g00u46we.g5j95ea0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fphotocake-santaangela%2F18818%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fphotocake-santaangela%2Fi%2F10000056%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u46we.g5j94a9f.g00u46we.g5j95ea0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fphotocake-santaangela%2F18818%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fphotocake-santaangela%2Fi%2F10000056%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/photocake-santaangela/cabinet/08506740/08509621/imgrc0120464462.jpg?_ex=300x300",
-   "days": 31,
+   "days": 32,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -263,7 +263,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00sqj1e.g5j94010.g00sqj1e.g5j95075/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmusubi-cafe%2F10000012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmusubi-cafe%2Fi%2F10000012%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sqj1e.g5j94010.g00sqj1e.g5j95075/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmusubi-cafe%2F10000012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmusubi-cafe%2Fi%2F10000012%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/musubi-cafe/cabinet/compass1636274195.jpg?_ex=300x300",
-   "days": 31,
+   "days": 32,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -285,7 +285,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u46we.g5j94a9f.g00u46we.g5j95ea0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fphotocake-santaangela%2F18815%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fphotocake-santaangela%2Fi%2F10000097%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u46we.g5j94a9f.g00u46we.g5j95ea0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fphotocake-santaangela%2F18815%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fphotocake-santaangela%2Fi%2F10000097%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/photocake-santaangela/cabinet/08506740/08509621/imgrc0120464293.jpg?_ex=300x300",
-   "days": 31,
+   "days": 32,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -307,7 +307,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00sqj1e.g5j94010.g00sqj1e.g5j95075/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmusubi-cafe%2F10000013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmusubi-cafe%2Fi%2F10000013%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sqj1e.g5j94010.g00sqj1e.g5j95075/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmusubi-cafe%2F10000013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmusubi-cafe%2Fi%2F10000013%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/musubi-cafe/cabinet/compass1636270983.jpg?_ex=300x300",
-   "days": 31,
+   "days": 32,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -329,8 +329,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F2121%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000166%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F2121%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000166%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/nail/holex2/imgrc0077932584.jpg?_ex=300x300",
-   "days": 12,
-   "spark": "0.0,26.0 10.9,26.0 21.8,26.0 32.7,26.0 43.6,26.0 54.5,26.0 65.5,26.0 76.4,26.0 87.3,26.0 98.2,26.0 109.1,26.0 120.0,26.0"
+   "days": 13,
+   "spark": "0.0,26.0 10.0,26.0 20.0,26.0 30.0,26.0 40.0,26.0 50.0,26.0 60.0,26.0 70.0,26.0 80.0,26.0 90.0,26.0 100.0,26.0 110.0,26.0 120.0,26.0"
   },
   {
    "code": "gdf-tumugu:10000157",
@@ -351,8 +351,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F1023%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000157%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F1023%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000157%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/api/item6538_img01.jpg?_ex=300x300",
-   "days": 12,
-   "spark": "0.0,26.0 10.9,26.0 21.8,26.0 32.7,26.0 43.6,26.0 54.5,26.0 65.5,26.0 76.4,2.0 87.3,2.0 98.2,2.0 109.1,2.0 120.0,2.0"
+   "days": 13,
+   "spark": "0.0,26.0 10.0,26.0 20.0,26.0 30.0,26.0 40.0,26.0 50.0,26.0 60.0,26.0 70.0,2.0 80.0,2.0 90.0,2.0 100.0,2.0 110.0,2.0 120.0,2.0"
   },
   {
    "code": "gdf-tumugu:10000084",
@@ -373,7 +373,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F5102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000084%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F5102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000084%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/nail/variety/imgrc0075866722.jpg?_ex=300x300",
-   "days": 5,
+   "days": 6,
    "spark": ""
   },
   {
@@ -395,8 +395,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F2115%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000130%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2F2115%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000130%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/09672379/12153102/hole2_01.jpg?_ex=300x300",
-   "days": 12,
-   "spark": "0.0,26.0 10.9,26.0 21.8,26.0 32.7,26.0 43.6,26.0 54.5,26.0 65.5,26.0 76.4,26.0 87.3,26.0 98.2,26.0 109.1,26.0 120.0,26.0"
+   "days": 13,
+   "spark": "0.0,26.0 10.0,26.0 20.0,26.0 30.0,26.0 40.0,26.0 50.0,26.0 60.0,26.0 70.0,26.0 80.0,26.0 90.0,26.0 100.0,26.0 110.0,26.0 120.0,26.0"
   },
   {
    "code": "gdf-tumugu:10000081",
@@ -417,7 +417,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_2701%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000081%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_2701%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000081%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/api/item6507_img01.jpg?_ex=300x300",
-   "days": 5,
+   "days": 6,
    "spark": ""
   },
   {
@@ -439,7 +439,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_2502%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000076%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to38e.g5j94344.g00to38e.g5j95ab5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgdf-tumugu%2Fsweets_2502%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdf-tumugu%2Fi%2F10000076%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdf-tumugu/cabinet/api/roseberry_img_01.jpg?_ex=300x300",
-   "days": 1,
+   "days": 2,
    "spark": ""
   }
  ],
