@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "record_start": "2026-11-17",
  "rows": [
   {
    "code": "rl-waffle:10000107",
-   "name": "[14:00~12/24 09:59 P10倍] 冬ギフト ネット限定 神戸 ワッフルケーキ 8種 選べる コロコロ く",
+   "name": "冬ギフト ネット限定 神戸 ワッフルケーキ 8種 選べる コロコロ くるくる ブラウニーセット | ギフト お菓子 スイ",
    "price": 3580,
    "price_s": "3,580",
    "low": 3580,
@@ -13,20 +13,20 @@
    "is_low": true,
    "diff": 0,
    "diff_s": "",
-   "point_rate": 10,
+   "point_rate": 1,
    "postage_free": true,
-   "review_count": 32982,
+   "review_count": 32983,
    "review_average": 4.41,
    "shop": "ワッフル・ケーキの店R.L",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pq4we.g5j94ded.g00pq4we.g5j95747/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frl-waffle%2F0-set-kobe%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frl-waffle%2Fi%2F10000107%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pq4we.g5j94ded.g00pq4we.g5j95747/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frl-waffle%2F0-set-kobe%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frl-waffle%2Fi%2F10000107%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rl-waffle/cabinet/600_kyoutu/11706881/imgrc0115867802.jpg?_ex=300x300",
-   "days": 37,
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rl-waffle/cabinet/0-set-kobe/01.jpg?_ex=300x300",
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
    "code": "okashi:10000317",
-   "name": "＼P最大10倍／ お歳暮 お年賀 ギフト お菓子 和菓子 スイーツ プレゼント 冬ギフト 栗きんとん 高級 誕生日 土産",
+   "name": "お歳暮 お年賀 ギフト お菓子 和菓子 スイーツ プレゼント 冬ギフト 栗きんとん 高級 誕生日 土産 帰省土産 内祝 ",
    "price": 3980,
    "price_s": "3,980",
    "low": 3980,
@@ -43,8 +43,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pm5ve.g5j94ec6.g00pm5ve.g5j95e62/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fokashi%2Fkuri-kaki-tsume-10sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fokashi%2Fi%2F10000317%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pm5ve.g5j94ec6.g00pm5ve.g5j95e62/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fokashi%2Fkuri-kaki-tsume-10sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fokashi%2Fi%2F10000317%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/okashi/cabinet/img_oseibo/2026-a5b5-8.jpg?_ex=300x300",
-   "days": 12,
-   "spark": "0.0,26.0 10.9,26.0 21.8,26.0 32.7,26.0 43.6,26.0 54.5,26.0 65.5,26.0 76.4,26.0 87.3,26.0 98.2,26.0 109.1,26.0 120.0,26.0"
+   "days": 13,
+   "spark": "0.0,26.0 10.0,26.0 20.0,26.0 30.0,26.0 40.0,26.0 50.0,26.0 60.0,26.0 70.0,26.0 80.0,26.0 90.0,26.0 100.0,26.0 110.0,26.0 120.0,26.0"
   },
   {
    "code": "henri-charpentier:10001037",
@@ -59,13 +59,13 @@
    "diff_s": "",
    "point_rate": 10,
    "postage_free": true,
-   "review_count": 3390,
+   "review_count": 3394,
    "review_average": 4.75,
    "shop": "アンリ・シャルパンティエ",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxe.g5j94d4b.g00qsfxe.g5j952d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F771330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001037%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxe.g5j94d4b.g00qsfxe.g5j952d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F771330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001037%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/campaign2026/p-thumbnail-26/hfm30_p10.jpg?_ex=300x300",
-   "days": 37,
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -87,8 +87,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qtw9e.g5j9468d.g00qtw9e.g5j952f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foyachu%2F000-0002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foyachu%2Fi%2F10000197%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qtw9e.g5j9468d.g00qtw9e.g5j952f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foyachu%2F000-0002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foyachu%2Fi%2F10000197%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oyachu/cabinet/ygs/ygs_kago1_2507.jpg?_ex=300x300",
-   "days": 37,
-   "spark": "0.0,2.0 4.1,2.0 8.3,2.0 12.4,2.0 16.6,2.0 20.7,2.0 24.8,2.0 29.0,2.0 33.1,2.0 37.2,2.0 41.4,2.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,2.0 78.6,2.0 82.8,2.0 86.9,2.0 91.0,2.0 95.2,2.0 99.3,2.0 103.4,2.0 107.6,2.0 111.7,2.0 115.9,2.0 120.0,2.0"
+   "days": 38,
+   "spark": "0.0,2.0 4.1,2.0 8.3,2.0 12.4,2.0 16.6,2.0 20.7,2.0 24.8,2.0 29.0,2.0 33.1,2.0 37.2,2.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,2.0 74.5,2.0 78.6,2.0 82.8,2.0 86.9,2.0 91.0,2.0 95.2,2.0 99.3,2.0 103.4,2.0 107.6,2.0 111.7,2.0 115.9,2.0 120.0,2.0"
   },
   {
    "code": "kihachi:10000007",
@@ -109,7 +109,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r6p8e.g5j9486a.g00r6p8e.g5j95cd7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkihachi%2Fk12013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkihachi%2Fi%2F10000007%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r6p8e.g5j9486a.g00r6p8e.g5j95cd7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkihachi%2Fk12013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkihachi%2Fi%2F10000007%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kihachi/cabinet/ban/season/k12013_th_26os.jpg?_ex=300x300",
-   "days": 37,
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -131,8 +131,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rrzle.g5j948f8.g00rrzle.g5j955b6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Fmorin-healthy-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkasyou-morin%2Fi%2F10000341%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rrzle.g5j948f8.g00rrzle.g5j955b6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Fmorin-healthy-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkasyou-morin%2Fi%2F10000341%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kasyou-morin/cabinet/item01/07078316/saika-sum-11-12.jpg?_ex=300x300",
-   "days": 37,
-   "spark": "0.0,26.0 4.1,26.0 8.3,2.0 12.4,2.0 16.6,2.0 20.7,2.0 24.8,2.0 29.0,2.0 33.1,2.0 37.2,2.0 41.4,2.0 45.5,2.0 49.7,2.0 53.8,2.0 57.9,2.0 62.1,2.0 66.2,2.0 70.3,2.0 74.5,2.0 78.6,2.0 82.8,2.0 86.9,2.0 91.0,2.0 95.2,2.0 99.3,2.0 103.4,2.0 107.6,2.0 111.7,2.0 115.9,2.0 120.0,2.0"
+   "days": 38,
+   "spark": "0.0,26.0 4.1,2.0 8.3,2.0 12.4,2.0 16.6,2.0 20.7,2.0 24.8,2.0 29.0,2.0 33.1,2.0 37.2,2.0 41.4,2.0 45.5,2.0 49.7,2.0 53.8,2.0 57.9,2.0 62.1,2.0 66.2,2.0 70.3,2.0 74.5,2.0 78.6,2.0 82.8,2.0 86.9,2.0 91.0,2.0 95.2,2.0 99.3,2.0 103.4,2.0 107.6,2.0 111.7,2.0 115.9,2.0 120.0,2.0"
   },
   {
    "code": "henri-charpentier:10002080",
@@ -147,13 +147,13 @@
    "diff_s": "",
    "point_rate": 15,
    "postage_free": true,
-   "review_count": 2624,
+   "review_count": 2626,
    "review_average": 4.7,
    "shop": "アンリ・シャルパンティエ",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxe.g5j94d4b.g00qsfxe.g5j952d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F773104%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10002080%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxe.g5j94d4b.g00qsfxe.g5j952d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F773104%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10002080%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/campaign2026/p-thumbnail-26/imgrc0149681998.jpg?_ex=300x300",
-   "days": 37,
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -175,29 +175,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r0q9e.g5j94cbb.g00r0q9e.g5j95955/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkashi%2Fotameshi1800a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkashi%2Fi%2F10000157%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r0q9e.g5j94cbb.g00r0q9e.g5j95955/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkashi%2Fotameshi1800a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkashi%2Fi%2F10000157%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kashi/cabinet/tokusyuu/otameshiset/1800a/iroiro9syu.jpg?_ex=300x300",
-   "days": 37,
-   "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
-  },
-  {
-   "code": "itohkyuemon:10000162",
-   "name": "プレゼント 孫 お菓子 抹茶あんみつ 4個入 6個入 § 餡蜜 スイーツ 和菓子 冷凍 プレゼント 人気 贈り物 宇治抹",
-   "price": 3999,
-   "price_s": "3,999",
-   "low": 3999,
-   "low_s": "3,999",
-   "low_day": "2026-11-17",
-   "is_low": true,
-   "diff": 0,
-   "diff_s": "",
-   "point_rate": 1,
-   "postage_free": true,
-   "review_count": 2268,
-   "review_average": 4.5,
-   "shop": "抹茶スイーツ宇治茶 伊藤久右衛門",
-   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pm5we.g5j948c6.g00pm5we.g5j959f9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fitohkyuemon%2F491045_2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fitohkyuemon%2Fi%2F10000162%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pm5we.g5j948c6.g00pm5we.g5j959f9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fitohkyuemon%2F491045_2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fitohkyuemon%2Fi%2F10000162%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/itohkyuemon/cabinet/14004369/491045_hn.jpg?_ex=300x300",
-   "days": 37,
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -213,13 +191,13 @@
    "diff_s": "",
    "point_rate": 10,
    "postage_free": true,
-   "review_count": 2242,
+   "review_count": 2244,
    "review_average": 4.75,
    "shop": "アンリ・シャルパンティエ",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxe.g5j94d4b.g00qsfxe.g5j952d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F772475%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001755%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxe.g5j94d4b.g00qsfxe.g5j952d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F772475%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001755%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/campaign2026/p-thumbnail-26/imgrc0145899366.jpg?_ex=300x300",
-   "days": 37,
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -235,13 +213,13 @@
    "diff_s": "",
    "point_rate": 2,
    "postage_free": true,
-   "review_count": 2056,
+   "review_count": 2058,
    "review_average": 4.64,
    "shop": "玉華堂",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pz2ue.g5j9456c.g00pz2ue.g5j95d2b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgyokkado%2F648596%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgyokkado%2Fi%2F10000225%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pz2ue.g5j9456c.g00pz2ue.g5j95d2b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgyokkado%2F648596%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgyokkado%2Fi%2F10000225%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gyokkado/cabinet/cart/kiwami_vani_cart.jpg?_ex=300x300",
-   "days": 37,
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -263,30 +241,30 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rrzle.g5j948f8.g00rrzle.g5j955b6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Fd-pudding%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkasyou-morin%2Fi%2F10000052%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rrzle.g5j948f8.g00rrzle.g5j955b6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Fd-pudding%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkasyou-morin%2Fi%2F10000052%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kasyou-morin/cabinet/06855486/09461603/imgrc0095931880.jpg?_ex=300x300",
-   "days": 37,
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
    "code": "maochan:10000047",
-   "name": "【大感謝祭300円OFF】 お歳暮 クリスマス スイーツ ギフト 和栗 モンブラン ケーキ お菓子 高級 おしゃれ 誕生",
-   "price": 3680,
-   "price_s": "3,680",
+   "name": "お歳暮 お年賀 スイーツ ギフト 和栗 モンブラン ケーキ お菓子 高級 おしゃれ 誕生日プレゼント 生羊羹 和栗 栗く",
+   "price": 3980,
+   "price_s": "3,980",
    "low": 3184,
    "low_s": "3,184",
    "low_day": "2026-11-20",
    "is_low": false,
-   "diff": 0,
-   "diff_s": "",
-   "point_rate": 1,
+   "diff": 300,
+   "diff_s": "+300円",
+   "point_rate": 10,
    "postage_free": true,
-   "review_count": 1574,
+   "review_count": 1575,
    "review_average": 4.72,
    "shop": "菓匠もりん(morin)",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u37he.g5j945ee.g00u37he.g5j95faa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaochan%2Fmcs-g1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaochan%2Fi%2F10000047%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u37he.g5j945ee.g00u37he.g5j95faa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaochan%2Fmcs-g1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaochan%2Fi%2F10000047%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/maochan/cabinet/shohin/montblanc/mb_1000.jpg?_ex=300x300",
-   "days": 37,
-   "spark": "0.0,26.0 4.1,26.0 8.3,2.0 12.4,2.0 16.6,2.0 20.7,2.0 24.8,2.0 29.0,2.0 33.1,2.0 37.2,2.0 41.4,2.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,2.0 78.6,2.0 82.8,2.0 86.9,2.0 91.0,2.0 95.2,2.0 99.3,2.0 103.4,11.0 107.6,11.0 111.7,11.0 115.9,11.0 120.0,11.0"
+   "days": 38,
+   "spark": "0.0,26.0 4.1,2.0 8.3,2.0 12.4,2.0 16.6,2.0 20.7,2.0 24.8,2.0 29.0,2.0 33.1,2.0 37.2,2.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,2.0 74.5,2.0 78.6,2.0 82.8,2.0 86.9,2.0 91.0,2.0 95.2,2.0 99.3,11.0 103.4,11.0 107.6,11.0 111.7,11.0 115.9,11.0 120.0,2.0"
   },
   {
    "code": "gregory-collet:10000016",
@@ -307,30 +285,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00q10ge.g5j94416.g00q10ge.g5j95d76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgregory-collet%2Fdegu%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgregory-collet%2Fi%2F10000016%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q10ge.g5j94416.g00q10ge.g5j95d76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgregory-collet%2Fdegu%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgregory-collet%2Fi%2F10000016%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gregory-collet/cabinet/assartiment/degu/2026/degu_01.jpg?_ex=300x300",
-   "days": 37,
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
-  },
-  {
-   "code": "bellevie-harima:10100866",
-   "name": "＼まだ間に合う／お歳暮 冬ギフト スイーツ お菓子 ギフト 楽天1位★ギフト大賞 内祝い ひんやり アイスクリーム ひと",
-   "price": 3180,
-   "price_s": "3,180",
-   "low": 3180,
-   "low_s": "3,180",
-   "low_day": "2026-11-17",
-   "is_low": true,
-   "diff": 0,
-   "diff_s": "",
-   "point_rate": 1,
-   "postage_free": true,
-   "review_count": 1319,
-   "review_average": 4.6,
-   "shop": "ソムリエ@ギフト",
-   "url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9e.g5j94991.g00q1q9e.g5j95d98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fdanke-ice002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10100866%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9e.g5j94991.g00q1q9e.g5j95d98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fdanke-ice002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10100866%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/9999/gift2/hitteic15_s1a.jpg?_ex=300x300",
-   "days": 27,
-   "spark": "0.0,26.0 4.6,26.0 9.2,26.0 13.8,26.0 18.5,26.0 23.1,26.0 27.7,26.0 32.3,26.0 36.9,26.0 41.5,26.0 46.2,26.0 50.8,26.0 55.4,26.0 60.0,26.0 64.6,26.0 69.2,26.0 73.8,26.0 78.5,26.0 83.1,26.0 87.7,26.0 92.3,26.0 96.9,26.0 101.5,26.0 106.2,26.0 110.8,26.0 115.4,26.0 120.0,26.0"
   },
   {
    "code": "kasyou-morin:10000394",
@@ -351,7 +307,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rrzle.g5j948f8.g00rrzle.g5j955b6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Ftiramisu-6%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkasyou-morin%2Fi%2F10000394%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rrzle.g5j948f8.g00rrzle.g5j955b6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Ftiramisu-6%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkasyou-morin%2Fi%2F10000394%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kasyou-morin/cabinet/06855486/07563144/09185954/rinka-thum46812.jpg?_ex=300x300",
-   "days": 37,
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -367,13 +323,13 @@
    "diff_s": "",
    "point_rate": 1,
    "postage_free": true,
-   "review_count": 1277,
+   "review_count": 1279,
    "review_average": 4.62,
    "shop": "ソムリエ@ギフト",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9e.g5j94991.g00q1q9e.g5j95d98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fdanke-3000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10037552%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9e.g5j94991.g00q1q9e.g5j95d98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fdanke-3000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10037552%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/9999/gift2/sf28_s1a.jpg?_ex=300x300",
-   "days": 37,
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/food/sweets3/sf28_s1a.jpg?_ex=300x300",
+   "days": 38,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
@@ -395,8 +351,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tb15e.g5j9459c.g00tb15e.g5j956cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstri%2Fcheesecake0001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstri%2Fi%2F10000041%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tb15e.g5j9459c.g00tb15e.g5j956cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstri%2Fcheesecake0001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstri%2Fi%2F10000041%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/stri/cabinet/item/09377510/cheesecake0001/cheese0703.jpg?_ex=300x300",
-   "days": 37,
-   "spark": "0.0,2.0 4.1,2.0 8.3,2.0 12.4,2.0 16.6,2.0 20.7,2.0 24.8,2.0 29.0,2.0 33.1,2.0 37.2,2.0 41.4,2.0 45.5,2.0 49.7,2.0 53.8,2.0 57.9,2.0 62.1,2.0 66.2,2.0 70.3,2.0 74.5,2.0 78.6,2.0 82.8,2.0 86.9,2.0 91.0,2.0 95.2,2.0 99.3,2.0 103.4,2.0 107.6,2.0 111.7,2.0 115.9,26.0 120.0,26.0"
+   "days": 38,
+   "spark": "0.0,2.0 4.1,2.0 8.3,2.0 12.4,2.0 16.6,2.0 20.7,2.0 24.8,2.0 29.0,2.0 33.1,2.0 37.2,2.0 41.4,2.0 45.5,2.0 49.7,2.0 53.8,2.0 57.9,2.0 62.1,2.0 66.2,2.0 70.3,2.0 74.5,2.0 78.6,2.0 82.8,2.0 86.9,2.0 91.0,2.0 95.2,2.0 99.3,2.0 103.4,2.0 107.6,2.0 111.7,26.0 115.9,26.0 120.0,26.0"
   },
   {
    "code": "henri-charpentier:10001741",
@@ -411,14 +367,14 @@
    "diff_s": "",
    "point_rate": 10,
    "postage_free": true,
-   "review_count": 1227,
+   "review_count": 1231,
    "review_average": 4.72,
    "shop": "アンリ・シャルパンティエ",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxe.g5j94d4b.g00qsfxe.g5j952d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F772465%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001741%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxe.g5j94d4b.g00qsfxe.g5j952d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F772465%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001741%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/campaign2026/p-thumbnail-26/imgrc0145899370.jpg?_ex=300x300",
-   "days": 19,
-   "spark": "0.0,26.0 6.7,26.0 13.3,26.0 20.0,26.0 26.7,26.0 33.3,26.0 40.0,26.0 46.7,26.0 53.3,26.0 60.0,26.0 66.7,26.0 73.3,26.0 80.0,26.0 86.7,26.0 93.3,26.0 100.0,26.0 106.7,26.0 113.3,26.0 120.0,26.0"
+   "days": 20,
+   "spark": "0.0,26.0 6.3,26.0 12.6,26.0 18.9,26.0 25.3,26.0 31.6,26.0 37.9,26.0 44.2,26.0 50.5,26.0 56.8,26.0 63.2,26.0 69.5,26.0 75.8,26.0 82.1,26.0 88.4,26.0 94.7,26.0 101.1,26.0 107.4,26.0 113.7,26.0 120.0,26.0"
   },
   {
    "code": "gyokkado:10000222",
@@ -439,8 +395,52 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pz2ue.g5j9456c.g00pz2ue.g5j95d2b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgyokkado%2F643045%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgyokkado%2Fi%2F10000222%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pz2ue.g5j9456c.g00pz2ue.g5j95d2b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgyokkado%2F643045%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgyokkado%2Fi%2F10000222%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gyokkado/cabinet/cart/kiwami-ari-vani_cart.jpg?_ex=300x300",
-   "days": 35,
+   "days": 36,
    "spark": "0.0,26.0 4.1,26.0 8.3,26.0 12.4,26.0 16.6,26.0 20.7,26.0 24.8,26.0 29.0,26.0 33.1,26.0 37.2,26.0 41.4,26.0 45.5,26.0 49.7,26.0 53.8,26.0 57.9,26.0 62.1,26.0 66.2,26.0 70.3,26.0 74.5,26.0 78.6,26.0 82.8,26.0 86.9,26.0 91.0,26.0 95.2,26.0 99.3,26.0 103.4,26.0 107.6,26.0 111.7,26.0 115.9,26.0 120.0,26.0"
+  },
+  {
+   "code": "ishimura:10000225",
+   "name": "【送料無料】石村萬盛堂セレクト和洋菓子詰合せ お年賀 お歳暮 御歳暮 お祝い 内祝い 御礼 お供え 御供 志 ギフト 鶴",
+   "price": 3500,
+   "price_s": "3,500",
+   "low": 3500,
+   "low_s": "3,500",
+   "low_day": "2026-11-17",
+   "is_low": true,
+   "diff": 0,
+   "diff_s": "",
+   "point_rate": 1,
+   "postage_free": true,
+   "review_count": 1174,
+   "review_average": 4.68,
+   "shop": "石村萬盛堂楽天市場店",
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00qyu2e.g5j944ca.g00qyu2e.g5j9572a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fishimura%2F15653%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fishimura%2Fi%2F10000225%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qyu2e.g5j944ca.g00qyu2e.g5j9572a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fishimura%2F15653%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fishimura%2Fi%2F10000225%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ishimura/cabinet/ishimura_serect/select2023/11754752/imgrc0124337130.jpg?_ex=300x300",
+   "days": 29,
+   "spark": "0.0,26.0 4.3,26.0 8.6,26.0 12.9,26.0 17.1,26.0 21.4,26.0 25.7,26.0 30.0,26.0 34.3,26.0 38.6,26.0 42.9,26.0 47.1,26.0 51.4,26.0 55.7,26.0 60.0,26.0 64.3,26.0 68.6,26.0 72.9,26.0 77.1,26.0 81.4,26.0 85.7,26.0 90.0,26.0 94.3,26.0 98.6,26.0 102.9,26.0 107.1,26.0 111.4,26.0 115.7,26.0 120.0,26.0"
+  },
+  {
+   "code": "hanaechizen:10000141",
+   "name": "本日15時受付⇒即日発送　クリスマス お歳暮 冬の贈り物 お年賀 プレゼント スイーツ お祝 ケーキ お菓子 送料無料 ",
+   "price": 3780,
+   "price_s": "3,780",
+   "low": 3780,
+   "low_s": "3,780",
+   "low_day": "2026-12-06",
+   "is_low": false,
+   "diff": 0,
+   "diff_s": "",
+   "point_rate": 1,
+   "postage_free": false,
+   "review_count": 971,
+   "review_average": 4.41,
+   "shop": "創作和洋菓子 花えちぜん",
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00qcqwe.g5j944a1.g00qcqwe.g5j95cb1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanaechizen%2Fcheese002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanaechizen%2Fi%2F10000141%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
+   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qcqwe.g5j944a1.g00qcqwe.g5j95cb1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanaechizen%2Fcheese002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanaechizen%2Fi%2F10000141%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hanaechizen/cabinet/medama/xmas/cheese002_x26o.jpg?_ex=300x300",
+   "days": 5,
+   "spark": ""
   }
  ],
  "drops": []
