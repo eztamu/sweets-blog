@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "record_start": "2026-11-17",
  "rows": [
   {
@@ -11,8 +11,8 @@
    "low_s": "432",
    "low_day": "2026-12-28",
    "is_low": false,
-   "diff": 108,
-   "diff_s": "+108円",
+   "diff": 0,
+   "diff_s": "",
    "point_rate": 1,
    "postage_free": false,
    "review_count": 93,
@@ -21,8 +21,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pnzpe.g5j94ca5.g00pnzpe.g5j9507e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuigodori%2F200gmomo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsuigodori%2Fi%2F10000046%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pnzpe.g5j94ca5.g00pnzpe.g5j9507e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuigodori%2F200gmomo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsuigodori%2Fi%2F10000046%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/suigodori/cabinet/suigo/smmkm.jpg?_ex=300x300",
-   "days": 11,
-   "spark": "0.0,2.0 12.0,2.0 24.0,2.0 36.0,2.0 48.0,2.0 60.0,2.0 72.0,26.0 84.0,26.0 96.0,26.0 108.0,26.0 120.0,2.0"
+   "days": 12,
+   "spark": "0.0,2.0 10.9,2.0 21.8,2.0 32.7,2.0 43.6,2.0 54.5,2.0 65.5,26.0 76.4,26.0 87.3,26.0 98.2,26.0 109.1,2.0 120.0,2.0"
   },
   {
    "code": "salondelien20180830:10000021",
@@ -43,8 +43,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u2xie.g5j946e5.g00u2xie.g5j95e8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalondelien20180830%2Fcompass1669306059%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsalondelien20180830%2Fi%2F10000021%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u2xie.g5j946e5.g00u2xie.g5j95e8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalondelien20180830%2Fcompass1669306059%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsalondelien20180830%2Fi%2F10000021%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/salondelien20180830/cabinet/miyabi-top7-1.jpg?_ex=300x300",
-   "days": 9,
-   "spark": "0.0,26.0 15.0,26.0 30.0,26.0 45.0,26.0 60.0,26.0 75.0,26.0 90.0,26.0 105.0,26.0 120.0,26.0"
+   "days": 10,
+   "spark": "0.0,26.0 13.3,26.0 26.7,26.0 40.0,26.0 53.3,26.0 66.7,26.0 80.0,26.0 93.3,26.0 106.7,26.0 120.0,26.0"
   },
   {
    "code": "salondelien20180830:10000050",
@@ -65,8 +65,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u2xie.g5j946e5.g00u2xie.g5j95e8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalondelien20180830%2Fmizukigozen%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsalondelien20180830%2Fi%2F10000050%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u2xie.g5j946e5.g00u2xie.g5j95e8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalondelien20180830%2Fmizukigozen%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsalondelien20180830%2Fi%2F10000050%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/salondelien20180830/cabinet/mizuki-top11.jpg?_ex=300x300",
-   "days": 9,
-   "spark": "0.0,26.0 15.0,26.0 30.0,26.0 45.0,26.0 60.0,26.0 75.0,26.0 90.0,26.0 105.0,26.0 120.0,26.0"
+   "days": 10,
+   "spark": "0.0,26.0 13.3,26.0 26.7,26.0 40.0,26.0 53.3,26.0 66.7,26.0 80.0,26.0 93.3,26.0 106.7,26.0 120.0,26.0"
   },
   {
    "code": "nikukobo-nakamura:10000010",
@@ -87,8 +87,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00us8te.g5j941dd.g00us8te.g5j95ba4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikukobo-nakamura%2Fn0011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnikukobo-nakamura%2Fi%2F10000010%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00us8te.g5j941dd.g00us8te.g5j95ba4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikukobo-nakamura%2Fn0011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnikukobo-nakamura%2Fi%2F10000010%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nikukobo-nakamura/cabinet/12364336/n0011.jpg?_ex=300x300",
-   "days": 7,
-   "spark": "0.0,26.0 20.0,26.0 40.0,26.0 60.0,26.0 80.0,26.0 100.0,26.0 120.0,26.0"
+   "days": 8,
+   "spark": "0.0,26.0 17.1,26.0 34.3,26.0 51.4,26.0 68.6,26.0 85.7,26.0 102.9,26.0 120.0,26.0"
   },
   {
    "code": "profoods:10012274",
@@ -98,7 +98,7 @@
    "low": 228,
    "low_s": "228",
    "low_day": "2026-12-27",
-   "is_low": false,
+   "is_low": true,
    "diff": 0,
    "diff_s": "",
    "point_rate": 1,
@@ -109,8 +109,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pw95e.g5j94971.g00pw95e.g5j9586a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprofoods%2F10012274%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fprofoods%2Fi%2F10012274%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pw95e.g5j94971.g00pw95e.g5j9586a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprofoods%2F10012274%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fprofoods%2Fi%2F10012274%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/profoods/cabinet/image14/0101967_1.jpg?_ex=300x300",
-   "days": 6,
-   "spark": ""
+   "days": 7,
+   "spark": "0.0,26.0 20.0,26.0 40.0,26.0 60.0,26.0 80.0,26.0 100.0,26.0 120.0,26.0"
   },
   {
    "code": "profoods:10012276",
@@ -120,7 +120,7 @@
    "low": 325,
    "low_s": "325",
    "low_day": "2026-12-27",
-   "is_low": false,
+   "is_low": true,
    "diff": 0,
    "diff_s": "",
    "point_rate": 1,
@@ -131,8 +131,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pw95e.g5j94971.g00pw95e.g5j9586a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprofoods%2F10012276%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fprofoods%2Fi%2F10012276%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pw95e.g5j94971.g00pw95e.g5j9586a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprofoods%2F10012276%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fprofoods%2Fi%2F10012276%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/profoods/cabinet/image14/0101981_1.jpg?_ex=300x300",
-   "days": 6,
-   "spark": ""
+   "days": 7,
+   "spark": "0.0,26.0 20.0,26.0 40.0,26.0 60.0,26.0 80.0,26.0 100.0,26.0 120.0,26.0"
   },
   {
    "code": "sasuboshi:10000026",
@@ -142,9 +142,9 @@
    "low": 4640,
    "low_s": "4,640",
    "low_day": "2027-01-01",
-   "is_low": false,
-   "diff": -1160,
-   "diff_s": "−1,160円",
+   "is_low": true,
+   "diff": 0,
+   "diff_s": "",
    "point_rate": 1,
    "postage_free": false,
    "review_count": 21,
@@ -152,9 +152,9 @@
    "shop": "さすぼし蒲鉾 楽天市場店",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00so9he.g5j94e32.g00so9he.g5j9520b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsasuboshi%2F10000082404%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsasuboshi%2Fi%2F10000026%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00so9he.g5j94e32.g00so9he.g5j9520b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsasuboshi%2F10000082404%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsasuboshi%2Fi%2F10000026%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sasuboshi/cabinet/sale_thumbnail/10000082404_cp20.jpg?_ex=300x300",
-   "days": 6,
-   "spark": ""
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sasuboshi/cabinet/setproducts/dateset/miyabi_01.jpg?_ex=300x300",
+   "days": 7,
+   "spark": "0.0,2.0 20.0,2.0 40.0,2.0 60.0,2.0 80.0,2.0 100.0,26.0 120.0,26.0"
   },
   {
    "code": "nikukobo-nakamura:10000007",
@@ -164,7 +164,7 @@
    "low": 5480,
    "low_s": "5,480",
    "low_day": "2026-12-27",
-   "is_low": false,
+   "is_low": true,
    "diff": 0,
    "diff_s": "",
    "point_rate": 10,
@@ -175,8 +175,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00us8te.g5j941dd.g00us8te.g5j95ba4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikukobo-nakamura%2Fn0012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnikukobo-nakamura%2Fi%2F10000007%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00us8te.g5j941dd.g00us8te.g5j95ba4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikukobo-nakamura%2Fn0012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnikukobo-nakamura%2Fi%2F10000007%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nikukobo-nakamura/cabinet/12364336/n0012.jpg?_ex=300x300",
-   "days": 6,
-   "spark": ""
+   "days": 7,
+   "spark": "0.0,26.0 20.0,26.0 40.0,26.0 60.0,26.0 80.0,26.0 100.0,26.0 120.0,26.0"
   },
   {
    "code": "nikukobo-nakamura:10000003",
@@ -197,7 +197,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00us8te.g5j941dd.g00us8te.g5j95ba4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikukobo-nakamura%2Fn0003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnikukobo-nakamura%2Fi%2F10000003%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00us8te.g5j941dd.g00us8te.g5j95ba4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikukobo-nakamura%2Fn0003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnikukobo-nakamura%2Fi%2F10000003%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nikukobo-nakamura/cabinet/12364336/n0003-20260424.jpg?_ex=300x300",
-   "days": 5,
+   "days": 6,
    "spark": ""
   },
   {
@@ -208,7 +208,7 @@
    "low": 4980,
    "low_s": "4,980",
    "low_day": "2026-12-27",
-   "is_low": false,
+   "is_low": true,
    "diff": 0,
    "diff_s": "",
    "point_rate": 10,
@@ -219,8 +219,8 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00us8te.g5j941dd.g00us8te.g5j95ba4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikukobo-nakamura%2Fn0010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnikukobo-nakamura%2Fi%2F10000011%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00us8te.g5j941dd.g00us8te.g5j95ba4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikukobo-nakamura%2Fn0010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnikukobo-nakamura%2Fi%2F10000011%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nikukobo-nakamura/cabinet/12364336/n0010.jpg?_ex=300x300",
-   "days": 6,
-   "spark": ""
+   "days": 7,
+   "spark": "0.0,26.0 20.0,26.0 40.0,26.0 60.0,26.0 80.0,26.0 100.0,26.0 120.0,26.0"
   },
   {
    "code": "kawakami-fish:10000215",
@@ -241,7 +241,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tsq6e.g5j943f5.g00tsq6e.g5j95184/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkawakami-fish%2F10000215%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkawakami-fish%2Fi%2F10000215%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tsq6e.g5j943f5.g00tsq6e.g5j95184/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkawakami-fish%2F10000215%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkawakami-fish%2Fi%2F10000215%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kawakami-fish/cabinet/10645325/imgrc0117028116.jpg?_ex=300x300",
-   "days": 5,
+   "days": 6,
    "spark": ""
   },
   {
@@ -263,7 +263,7 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u2xie.g5j946e5.g00u2xie.g5j95e8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalondelien20180830%2Fhiragigozenn%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsalondelien20180830%2Fi%2F10000049%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u2xie.g5j946e5.g00u2xie.g5j95e8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalondelien20180830%2Fhiragigozenn%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsalondelien20180830%2Fi%2F10000049%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/salondelien20180830/cabinet/akatsuki-top10.jpg?_ex=300x300",
-   "days": 5,
+   "days": 6,
    "spark": ""
   },
   {
@@ -285,52 +285,6 @@
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u2xie.g5j946e5.g00u2xie.g5j95e8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalondelien20180830%2Fcompass1646888118%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsalondelien20180830%2Fi%2F10000006%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u2xie.g5j946e5.g00u2xie.g5j95e8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalondelien20180830%2Fcompass1646888118%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsalondelien20180830%2Fi%2F10000006%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/salondelien20180830/cabinet/sai-top2.jpg?_ex=300x300",
-   "days": 5,
-   "spark": ""
-  },
-  {
-   "code": "sasuboshi:10000024",
-   "name": "【新春初売★20%OFF】お歳暮 冬ギフト かまぼこ 紅白 セット 蒲鉾 おせち 具材 上板蒲鉾 静岡 由比 老舗 こだ",
-   "price": 3280,
-   "price_s": "3,280",
-   "low": 3280,
-   "low_s": "3,280",
-   "low_day": "2027-01-01",
-   "is_low": false,
-   "diff": -820,
-   "diff_s": "−820円",
-   "point_rate": 1,
-   "postage_free": false,
-   "review_count": 10,
-   "review_average": 4.6,
-   "shop": "さすぼし蒲鉾 楽天市場店",
-   "url": "https://hb.afl.rakuten.co.jp/hgc/g00so9he.g5j94e32.g00so9he.g5j9520b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsasuboshi%2F100082401%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsasuboshi%2Fi%2F10000024%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00so9he.g5j94e32.g00so9he.g5j9520b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsasuboshi%2F100082401%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsasuboshi%2Fi%2F10000024%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sasuboshi/cabinet/sale_thumbnail/100082401_cp20.jpg?_ex=300x300",
-   "days": 3,
-   "spark": ""
-  }
- ],
- "drops": [
-  {
-   "code": "sasuboshi:10000026",
-   "name": "【新春初売★20%OFF】お歳暮 冬ギフト かまぼこ 伊達巻 紅白 セット 献上 蒲鉾 おせち 具材 【送料無料】 雅 ",
-   "price": 4640,
-   "price_s": "4,640",
-   "low": 4640,
-   "low_s": "4,640",
-   "low_day": "2027-01-01",
-   "is_low": false,
-   "diff": -1160,
-   "diff_s": "−1,160円",
-   "point_rate": 1,
-   "postage_free": false,
-   "review_count": 21,
-   "review_average": 4.57,
-   "shop": "さすぼし蒲鉾 楽天市場店",
-   "url": "https://hb.afl.rakuten.co.jp/hgc/g00so9he.g5j94e32.g00so9he.g5j9520b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsasuboshi%2F10000082404%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsasuboshi%2Fi%2F10000026%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00so9he.g5j94e32.g00so9he.g5j9520b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsasuboshi%2F10000082404%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsasuboshi%2Fi%2F10000026%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sasuboshi/cabinet/sale_thumbnail/10000082404_cp20.jpg?_ex=300x300",
    "days": 6,
    "spark": ""
   },
@@ -343,8 +297,8 @@
    "low_s": "3,280",
    "low_day": "2027-01-01",
    "is_low": false,
-   "diff": -820,
-   "diff_s": "−820円",
+   "diff": 0,
+   "diff_s": "",
    "point_rate": 1,
    "postage_free": false,
    "review_count": 10,
@@ -352,9 +306,10 @@
    "shop": "さすぼし蒲鉾 楽天市場店",
    "url": "https://hb.afl.rakuten.co.jp/hgc/g00so9he.g5j94e32.g00so9he.g5j9520b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsasuboshi%2F100082401%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsasuboshi%2Fi%2F10000024%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
    "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00so9he.g5j94e32.g00so9he.g5j9520b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsasuboshi%2F100082401%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsasuboshi%2Fi%2F10000024%2F&rafcid=wsc_i_is_b07f4992-6a02-4d81-99d0-54b67095641a",
-   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sasuboshi/cabinet/sale_thumbnail/100082401_cp20.jpg?_ex=300x300",
-   "days": 3,
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sasuboshi/cabinet/kamaboko/jyoitakaset/20230926115341_1.jpg?_ex=300x300",
+   "days": 4,
    "spark": ""
   }
- ]
+ ],
+ "drops": []
 }
